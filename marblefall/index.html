@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marblefall Gauntlet — final results</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #101418; color: #e8ecef; margin: 0; padding: 2rem 1rem; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h2 { margin-top: 2rem; }
+  .sub, .note { color: #9fb0bd; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #2c3844; padding: .45rem .6rem; text-align: left; }
+  th { background: #1a222b; }
+  a { color: #6fc3ff; }
+</style>
+</head>
+<body>
+<main>
+<h1>Marblefall Gauntlet — final results</h1>
+<p class="sub">One frozen brief, every seat builds the same physics marble game from an empty folder, max 3 fix rounds, machine grading out of 100.</p>
+<p class="note">Note: the Marblefall build files themselves are not published on this site — only the final report survives in the records. The playable sister bench is <a href="../portalfell/">Portalfell</a>.</p>
+
+<h2>Round 1 — Nov 7, 2026</h2>
+<p>Four winners from earlier trials each built the game.</p>
+<table>
+  <tr><th>Seat</th><th>Score</th></tr>
+  <tr><td>Spark</td><td>99</td></tr>
+  <tr><td>Wonder</td><td>95</td></tr>
+  <tr><td>GLM</td><td>8</td></tr>
+  <tr><td>DeepSeek</td><td>0</td></tr>
+</table>
+<p>DeepSeek's zero has a named cause: <strong>reasoning exhaustion</strong>. The harness set a 32K output cap with no reasoning limit; DeepSeek burned 127,999 reasoning tokens and emitted zero bytes of game. The operator ruled no re-run: the failure mode is the finding.</p>
+<p>The pattern behind the board: the two finishers worked inside a real agent loop; the two raw single-shot API entries collapsed. Inside an agent harness with reasoning kept low, the same class of model performs very differently — harness matters as much as the brain.</p>
+
+<h2>Open Round — Nov 19, 2026</h2>
+<p>The bench reopened to a 15-seat field. Metered spend on the Aider legs: $0.1934 for the round.</p>
+
+<h3>Two-run averages</h3>
+<p>Only seats with two completed runs get an average — no champion moves on one run.</p>
+<table>
+  <tr><th>Seat</th><th>Two-run average</th></tr>
+  <tr><td>Claude (Opus 5.5)</td><td>94.0 — consistency king</td></tr>
+  <tr><td>Ember</td><td>91.0</td></tr>
+  <tr><td>Auto</td><td>84.0</td></tr>
+  <tr><td>Neon</td><td>49.5 — highest ceiling of the field, least reliable</td></tr>
+</table>
+
+<h3>Single-run scores</h3>
+<table>
+  <tr><th>Seat</th><th>Score</th></tr>
+  <tr><td>Spark</td><td>99</td></tr>
+  <tr><td>Wonder</td><td>95</td></tr>
+  <tr><td>DeepSeek</td><td>90</td></tr>
+  <tr><td>ChatGPT</td><td>66</td></tr>
+  <tr><td>Qwen</td><td>50</td></tr>
+  <tr><td>Haiku</td><td>48</td></tr>
+  <tr><td>GLM</td><td>46</td></tr>
+  <tr><td>GPT-OSS-120B</td><td>23</td></tr>
+  <tr><td>Hydrogen</td><td>3</td></tr>
+  <tr><td>Nemotron</td><td>0</td></tr>
+  <tr><td>Gemma</td><td>0</td></tr>
+  <tr><td>North Mini Code</td><td>0</td></tr>
+</table>
+<p>Notes on the zeroes and near-zeroes:</p>
+<ul>
+  <li><strong>Nemotron and Gemma</strong> scored 0 in this round; Gemma's free route also returned rate-limit errors on every attempt across three separate programs in this period — a route failure, recorded as such, distinct from a quality score.</li>
+  <li><strong>North Mini Code</strong> scored 0 and was later withdrawn from OpenRouter entirely (Nov 19–20, 2026).</li>
+  <li><strong>Grokbot's</strong> first run scored 0 on a delivery failure; its late delivery was graded separately at 95 and is not folded into any average.</li>
+</ul>
+
+<h2>What the Gauntlet settled</h2>
+<ul>
+  <li>Raw single-shot calls with no reasoning cap are a trap for reasoning-heavy models; the same model inside an agent harness at low reasoning is a different performer.</li>
+  <li>Averages, not peaks, seat champions: Claude's 94.0 average with the field's best repeatability beat higher single-run flashes.</li>
+  <li>Route failures (rate limits, withdrawn models, delivery failures) are recorded as route failures, never quietly converted into quality verdicts.</li>
+</ul>
+<p class="note">Full record: <a href="https://github.com/thepodemail-lgtm/llm-trials/blob/main/marblefall/FINAL-REPORT.md">marblefall/FINAL-REPORT.md</a> in the llm-trials repo.</p>
+</main>
+</body>
+</html>

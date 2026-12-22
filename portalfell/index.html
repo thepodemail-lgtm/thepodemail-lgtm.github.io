@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portalfell — the portal-shooter bench</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #101418; color: #e8ecef; margin: 0; padding: 2rem 1rem; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h2 { margin-top: 2rem; }
+  .sub { color: #9fb0bd; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #2c3844; padding: .45rem .6rem; text-align: left; }
+  th { background: #1a222b; }
+  .podium td { font-size: 1.1rem; }
+  a { color: #6fc3ff; }
+  ul.builds { list-style: none; padding: 0; }
+  ul.builds li { margin: .55rem 0; }
+  ul.builds a { font-size: 1.05rem; }
+  .note { color: #9fb0bd; font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Portalfell</h1>
+<p class="sub">One frozen brief, eight AI builders: a Doom-style first-person room, two linked portals, three waves, demo-mode proof required. Benched November 20, 2026.</p>
+
+<h2>Official podium</h2>
+<table class="podium">
+  <tr><th>Place</th><th>Builder</th><th>Machine score</th></tr>
+  <tr><td>🥇 1st</td><td><strong>Claude</strong> (Opus 5.5)</td><td>95</td></tr>
+  <tr><td>🥈 2nd</td><td><strong>Grokbot</strong></td><td>95</td></tr>
+  <tr><td>🥉 3rd</td><td><strong>Neon</strong></td><td>93</td></tr>
+</table>
+<p>Three builders tied at 95 on the machine board. The tie was broken by a hands-on playtest: Claude's build was the standout in the player's hands, Grokbot's was strong, and Neon took third on the best feel of the round — while two high machine scores (DeepSeek 95, Spark 94) failed the same playtest and fell off the podium. Machine scores open the door; hands decide.</p>
+
+<h2>Full machine board</h2>
+<table>
+  <tr><th>Builder</th><th>First shot</th><th>Final</th><th>Fix rounds</th></tr>
+  <tr><td>DeepSeek V4.1 Flash (Aider)</td><td>90</td><td>95</td><td>1</td></tr>
+  <tr><td>Grokbot</td><td>95</td><td>95</td><td>0</td></tr>
+  <tr><td>Claude Opus 5.5</td><td>95</td><td>95</td><td>0</td></tr>
+  <tr><td>Spark</td><td>94</td><td>94</td><td>0</td></tr>
+  <tr><td>Neon (High)</td><td>65</td><td>93</td><td>1</td></tr>
+  <tr><td>Auto</td><td>56</td><td>92</td><td>1</td></tr>
+  <tr><td>Wonder</td><td>20</td><td>90</td><td>2</td></tr>
+  <tr><td>Ember 1.0 (Aider)</td><td>74</td><td>85</td><td>1</td></tr>
+</table>
+
+<h2>Play the builds</h2>
+<ul class="builds">
+  <li>🥇 <a href="claude-portalfell.html">Claude — Portalfell</a></li>
+  <li>🥈 <a href="grokbot-portalfell.html">Grokbot — Portalfell</a></li>
+  <li>🥉 <a href="neon-portalfell.html">Neon — Portalfell</a></li>
+  <li><a href="aider-deepseek-portalfell.html">DeepSeek (Aider) — Portalfell</a></li>
+  <li><a href="spark-portalfell.html">Spark — Portalfell</a></li>
+  <li><a href="auto-portalfell.html">Auto — Portalfell</a></li>
+  <li><a href="wonder-portalfell.html">Wonder — Portalfell</a></li>
+  <li><a href="aider-ember-portalfell.html">Ember (Aider) — Portalfell</a></li>
+</ul>
+
+<h2>Full results</h2>
+<p><a href="RESULTS.md">RESULTS.md</a> — the complete combined board: rubric, demo-win times, costs, the physics-wildcard claims, and what the bench proved.</p>
+<p class="note">Part of the <a href="https://github.com/thepodemail-lgtm/llm-trials">llm-trials</a> records. Every build shipped complete and demo-proven; total metered spend for the round was $0.0690.</p>
+</main>
+</body>
+</html>
